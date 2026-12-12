@@ -1,8 +1,8 @@
 {
-  "total": 2008,
-  "total_with_aliases": 2009,
+  "total": 2018,
+  "total_with_aliases": 2019,
   "total_aliases": 1,
-  "total_creators": 111,
+  "total_creators": 112,
   "leaderboard": [
     {
       "user_id": "U0761QE6D70",
@@ -1469,6 +1469,11 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/dynamo_puerto_fc/bcb56a9a9b821c5b.png"
         },
         {
+          "name": "d_jay",
+          "created": 1796919147,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/d_jay/12fc8df7acabde98.png"
+        },
+        {
           "name": "ea-games",
           "created": 1757337007,
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/ea-games/2fae19254cf43289.png"
@@ -2744,6 +2749,11 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/joysob/2e6306a5cf0df6ec.png"
         },
         {
+          "name": "jumper_george",
+          "created": 1796657432,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/jumper_george/c3dd004cc4710a43.png"
+        },
+        {
           "name": "jurassic_park",
           "created": 1770654966,
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/jurassic_park/06a3a1c1c79e54e6.png"
@@ -2767,6 +2777,11 @@
           "name": "kat_slater",
           "created": 1785755912,
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/kat_slater/309c5873b7f62022.png"
+        },
+        {
+          "name": "keep-it-up-alex",
+          "created": 1796817352,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/keep-it-up-alex/467f6f9779ab241e.png"
         },
         {
           "name": "ketchup",
@@ -2992,6 +3007,11 @@
           "name": "luke's_at_the_wheel",
           "created": 1754408487,
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/luke%2527s_at_the_wheel/caed20409b4652f0.png"
+        },
+        {
+          "name": "luke_the_nuke",
+          "created": 1796769177,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/luke_the_nuke/ca8f88cd2fc29efa.png"
         },
         {
           "name": "luton_town_fc",
@@ -5240,7 +5260,7 @@
         }
       ],
       "rank": 1,
-      "count": 1046,
+      "count": 1050,
       "avatar": "https://avatars.slack-edge.com/2024-06-05/7226515885298_7789eb25631c47a09e3b_192.jpg"
     },
     {
@@ -6809,13 +6829,18 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/smug-bobby/c7659052cd390595.png"
         },
         {
+          "name": "undertaker-ali",
+          "created": 1796724835,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/undertaker-ali/a4a46d0f0cb4b17e.jpg"
+        },
+        {
           "name": "vinicius",
           "created": 1730733842,
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/vinicius/20b7b4f4a7e26151.jpg"
         }
       ],
       "rank": 6,
-      "count": 46,
+      "count": 47,
       "avatar": "https://avatars.slack-edge.com/2026-10-05/12213996758679_9d4e2a111ea96cab2369_192.jpg"
     },
     {
@@ -7240,10 +7265,15 @@
           "name": "wolves",
           "created": 1643729916,
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/wolves/53761ef8d98fa84a.png"
+        },
+        {
+          "name": "xmas-jumper",
+          "created": 1796749010,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/xmas-jumper/810c3023d23646a1.png"
         }
       ],
       "rank": 8,
-      "count": 38,
+      "count": 39,
       "avatar": "https://avatars.slack-edge.com/2022-11-16/4403434856192_2c7b699332f50a75117e_192.png"
     },
     {
@@ -8989,6 +9019,60 @@
       "avatar": "https://avatars.slack-edge.com/2020-06-18/1190034342069_3015e601d7dfa3cb249c_192.jpg"
     },
     {
+      "user_id": "U0B0Q3RF03T",
+      "display_name": "jenk.ali",
+      "emoji": [
+        {
+          "name": "captain-ireland-steven",
+          "created": 1786464504,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/captain-ireland-steven/880d26d03b632936.png"
+        },
+        {
+          "name": "dr-bird",
+          "created": 1781269867,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/dr-bird/b407d0611b69f77c.jpg"
+        },
+        {
+          "name": "frozen-inna",
+          "created": 1786020595,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/frozen-inna/58afae2084b94f3e.png"
+        },
+        {
+          "name": "geezer_scott",
+          "created": 1796035773,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/geezer_scott/711e3a8f8ea10198.jpg"
+        },
+        {
+          "name": "long-steven",
+          "created": 1784215259,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/long-steven/ff2f760c89d66165.png"
+        },
+        {
+          "name": "magic_number_man_harry",
+          "created": 1793110497,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/magic_number_man_harry/b86788189a4d4616.jpg"
+        },
+        {
+          "name": "scott_jobs",
+          "created": 1796740040,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/scott_jobs/b0673d2a719569c3.jpg"
+        },
+        {
+          "name": "sherlock_irwin_harry",
+          "created": 1796739937,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/sherlock_irwin_harry/e960765b3467414d.jpg"
+        },
+        {
+          "name": "silentharry",
+          "created": 1781617027,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/silentharry/718d4b62278c1885.jpg"
+        }
+      ],
+      "rank": 27,
+      "count": 9,
+      "avatar": "https://avatars.slack-edge.com/2026-05-13/11148044788592_50cde7581127df4d7d27_192.jpg"
+    },
+    {
       "user_id": "URGLTV93J",
       "display_name": "Daniel",
       "emoji": [
@@ -9033,7 +9117,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/yoda/11d7fb7bfbc59263.jpg"
         }
       ],
-      "rank": 27,
+      "rank": 28,
       "count": 8,
       "avatar": "https://avatars.slack-edge.com/2025-03-28/8671907994869_6207b83aa4ed2896db4b_192.jpg"
     },
@@ -9082,7 +9166,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/party-enock/281c7582d00ad335.jpg"
         }
       ],
-      "rank": 28,
+      "rank": 29,
       "count": 8,
       "avatar": "https://avatars.slack-edge.com/2024-05-07/7078398444659_987b2870d4c0fcb7417a_192.jpg"
     },
@@ -9131,7 +9215,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/wba-v-pompey/3d19b44d522aa317.png"
         }
       ],
-      "rank": 29,
+      "rank": 30,
       "count": 8,
       "avatar": "https://avatars.slack-edge.com/2023-02-15/4829760417664_b6476571880c0f3c8421_192.jpg"
     },
@@ -9175,7 +9259,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/tomthinking/d877fda7afdac844.png"
         }
       ],
-      "rank": 30,
+      "rank": 31,
       "count": 7,
       "avatar": "https://avatars.slack-edge.com/2026-06-29/11473801282178_cced8fe069e521d74496_192.jpg"
     },
@@ -9219,7 +9303,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/sc_bastia_logo_2024svg/996f0ff1cbe0c317.png"
         }
       ],
-      "rank": 31,
+      "rank": 32,
       "count": 7,
       "avatar": "https://avatars.slack-edge.com/2023-07-31/5677200191505_0e6c379b26ceb1b9eb10_192.jpg"
     },
@@ -9263,7 +9347,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/whitehawk_fc/54c1dcc062079ba2.png"
         }
       ],
-      "rank": 32,
+      "rank": 33,
       "count": 7,
       "avatar": "https://avatars.slack-edge.com/2024-02-06/6578834621991_480bd80a1e05a21a3054_192.png"
     },
@@ -9307,53 +9391,9 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/support/ef3d171845262cdd.jpg"
         }
       ],
-      "rank": 33,
-      "count": 7,
-      "avatar": "https://avatars.slack-edge.com/2024-11-15/8020349334695_28d7c60e0f448ed47f11_192.png"
-    },
-    {
-      "user_id": "U0B0Q3RF03T",
-      "display_name": "jenk.ali",
-      "emoji": [
-        {
-          "name": "captain-ireland-steven",
-          "created": 1786464504,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/captain-ireland-steven/880d26d03b632936.png"
-        },
-        {
-          "name": "dr-bird",
-          "created": 1781269867,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/dr-bird/b407d0611b69f77c.jpg"
-        },
-        {
-          "name": "frozen-inna",
-          "created": 1786020595,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/frozen-inna/58afae2084b94f3e.png"
-        },
-        {
-          "name": "geezer_scott",
-          "created": 1796035773,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/geezer_scott/711e3a8f8ea10198.jpg"
-        },
-        {
-          "name": "long-steven",
-          "created": 1784215259,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/long-steven/ff2f760c89d66165.png"
-        },
-        {
-          "name": "magic_number_man_harry",
-          "created": 1793110497,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/magic_number_man_harry/b86788189a4d4616.jpg"
-        },
-        {
-          "name": "silentharry",
-          "created": 1781617027,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/silentharry/718d4b62278c1885.jpg"
-        }
-      ],
       "rank": 34,
       "count": 7,
-      "avatar": "https://avatars.slack-edge.com/2026-05-13/11148044788592_50cde7581127df4d7d27_192.jpg"
+      "avatar": "https://avatars.slack-edge.com/2024-11-15/8020349334695_28d7c60e0f448ed47f11_192.png"
     },
     {
       "user_id": "U04H62ZQS5B",
@@ -9439,6 +9479,45 @@
       "avatar": "https://avatars.slack-edge.com/2021-10-12/2590046109685_361f08a222e76d431aa4_192.jpg"
     },
     {
+      "user_id": "U08GHU36X99",
+      "display_name": "Eugene Kruglik",
+      "emoji": [
+        {
+          "name": "ai-bullshit",
+          "created": 1787560080,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/ai-bullshit/edab3e1ae3b26dc2.jpg"
+        },
+        {
+          "name": "f-1",
+          "created": 1775738060,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/f-1/99e1e12c860ec36c.jpg"
+        },
+        {
+          "name": "gta-vi",
+          "created": 1795014978,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/gta-vi/cdbeb27b769d250b.png"
+        },
+        {
+          "name": "priten-knocking-door",
+          "created": 1796723474,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/priten-knocking-door/916d0dc41a2f9846.jpg"
+        },
+        {
+          "name": "stonks",
+          "created": 1752497384,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/stonks/d7ece41be0225ff4.jpg"
+        },
+        {
+          "name": "underground-logo",
+          "created": 1751962171,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/underground-logo/b4bd92a525481a2c.png"
+        }
+      ],
+      "rank": 37,
+      "count": 6,
+      "avatar": "https://avatars.slack-edge.com/2026-06-23/11418642170355_4341434155001153fd2e_192.png"
+    },
+    {
       "user_id": "U04RD39LJGP",
       "display_name": "Steve Jenkins",
       "emoji": [
@@ -9473,7 +9552,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/wrexham/f343ad87b81662ee.png"
         }
       ],
-      "rank": 37,
+      "rank": 38,
       "count": 6,
       "avatar": "https://avatars.slack-edge.com/2023-03-22/4983081562550_6c54af5d60dea84f4742_192.png"
     },
@@ -9512,7 +9591,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/weetabix/08f7b961c68d3512.jpg"
         }
       ],
-      "rank": 38,
+      "rank": 39,
       "count": 6,
       "avatar": "https://avatars.slack-edge.com/2023-09-05/5848426656611_ee2dc02f76679ed834b8_192.jpg"
     },
@@ -9551,7 +9630,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/scouting-jay/e56091a98864dcd6.png"
         }
       ],
-      "rank": 39,
+      "rank": 40,
       "count": 6,
       "avatar": "https://avatars.slack-edge.com/2025-09-29/9629279962496_63c96b6881d67a63efcd_192.png"
     },
@@ -9590,7 +9669,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/siuuuuuuum/30636723ef4926db.jpg"
         }
       ],
-      "rank": 40,
+      "rank": 41,
       "count": 6,
       "avatar": "https://avatars.slack-edge.com/2020-08-04/1280740785843_d365803e785e7c499e1a_192.jpg"
     },
@@ -9629,7 +9708,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/win/38cce511d3d12bec.jpg"
         }
       ],
-      "rank": 41,
+      "rank": 42,
       "count": 6,
       "avatar": "https://avatars.slack-edge.com/2024-12-12/8179831005649_33b85aae8e7fce07dc6c_192.jpg"
     },
@@ -9668,7 +9747,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/model/9e59549703cb0335.png"
         }
       ],
-      "rank": 42,
+      "rank": 43,
       "count": 6,
       "avatar": "https://avatars.slack-edge.com/2023-11-30/6269883976581_68a70400d2310c34184d_192.jpg"
     },
@@ -9702,43 +9781,9 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/slimshady/1171b7034483bd7d.jpg"
         }
       ],
-      "rank": 43,
-      "count": 5,
-      "avatar": "https://avatars.slack-edge.com/2022-09-29/4152173770978_f88bb94e0eeff65d9479_192.jpg"
-    },
-    {
-      "user_id": "U08GHU36X99",
-      "display_name": "Eugene Kruglik",
-      "emoji": [
-        {
-          "name": "ai-bullshit",
-          "created": 1787560080,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/ai-bullshit/edab3e1ae3b26dc2.jpg"
-        },
-        {
-          "name": "f-1",
-          "created": 1775738060,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/f-1/99e1e12c860ec36c.jpg"
-        },
-        {
-          "name": "gta-vi",
-          "created": 1795014978,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/gta-vi/cdbeb27b769d250b.png"
-        },
-        {
-          "name": "stonks",
-          "created": 1752497384,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/stonks/d7ece41be0225ff4.jpg"
-        },
-        {
-          "name": "underground-logo",
-          "created": 1751962171,
-          "url": "https://emoji.slack-edge.com/TG47D1M7Y/underground-logo/b4bd92a525481a2c.png"
-        }
-      ],
       "rank": 44,
       "count": 5,
-      "avatar": "https://avatars.slack-edge.com/2026-06-23/11418642170355_4341434155001153fd2e_192.png"
+      "avatar": "https://avatars.slack-edge.com/2022-09-29/4152173770978_f88bb94e0eeff65d9479_192.jpg"
     },
     {
       "user_id": "U04Q9RYEW7P",
@@ -10750,6 +10795,20 @@
       "avatar": "https://avatars.slack-edge.com/2024-08-06/7546598939425_44288cd67eeee4801f3c_192.png"
     },
     {
+      "user_id": "U0C629LA0SG",
+      "display_name": "Matt Richards",
+      "emoji": [
+        {
+          "name": "feisty-alex",
+          "created": 1796661144,
+          "url": "https://emoji.slack-edge.com/TG47D1M7Y/feisty-alex/f3ed4d8b88afc281.png"
+        }
+      ],
+      "rank": 91,
+      "count": 1,
+      "avatar": "https://avatars.slack-edge.com/2026-11-16/12647992474976_708b14425ae84d246239_192.jpg"
+    },
+    {
       "user_id": "U034X8JAQG7",
       "display_name": "James Beatt",
       "emoji": [
@@ -10759,7 +10818,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/ffc/d484becc650c04ac.png"
         }
       ],
-      "rank": 91,
+      "rank": 92,
       "count": 1,
       "avatar": "https://secure.gravatar.com/avatar/95c749251ac918a2b94065e0835f696d.jpg?s=192&d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0024-192.png"
     },
@@ -10773,7 +10832,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/firebright/bbc891c37f74ef79.png"
         }
       ],
-      "rank": 92,
+      "rank": 93,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2025-08-27/9414503095301_bcbe2ed229a13df4f097_192.jpg"
     },
@@ -10787,7 +10846,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/godfather/c4e4ec95b7aab5fc.jpg"
         }
       ],
-      "rank": 93,
+      "rank": 94,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2021-09-13/2498555549169_0d02045cf156746083d3_192.png"
     },
@@ -10801,7 +10860,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/greggs_is_elite/a49e391963458347.png"
         }
       ],
-      "rank": 94,
+      "rank": 95,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2023-10-11/6017214188630_e71f63d32e2e2d1f24e2_192.png"
     },
@@ -10815,7 +10874,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/griezmann/9960f95b1740aa49.png"
         }
       ],
-      "rank": 95,
+      "rank": 96,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2024-06-04/7219972328963_d91e1678022b53e1b3e5_192.jpg"
     },
@@ -10829,7 +10888,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/heretoassist/9530240b5eae9752.jpg"
         }
       ],
-      "rank": 96,
+      "rank": 97,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2025-12-17/10124828126199_fa6307b0c2c172a8096b_192.png"
     },
@@ -10843,7 +10902,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/lieutenant-ignacio/bf307456e1cee5fe.png"
         }
       ],
-      "rank": 97,
+      "rank": 98,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2025-04-17/8765574759221_4ffc9a3e89aa6fadd364_192.jpg"
     },
@@ -10857,7 +10916,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/lu/cd0a2dbbec04b064.png"
         }
       ],
-      "rank": 98,
+      "rank": 99,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2025-01-06/8246815342630_682eef8006b38b3f56fa_192.png"
     },
@@ -10871,7 +10930,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/mufc/002e3ac715b23f47.png"
         }
       ],
-      "rank": 99,
+      "rank": 100,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2021-04-06/1943667007233_f111cf89c0359e9540fc_192.jpg"
     },
@@ -10885,7 +10944,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/nadal/bc14733e46dd0155.png"
         }
       ],
-      "rank": 100,
+      "rank": 101,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2022-08-10/3917634884069_5a8b387e45760e8cdca6_192.jpg"
     },
@@ -10899,7 +10958,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/papaj/f8eab4e8783b11e7.gif"
         }
       ],
-      "rank": 101,
+      "rank": 102,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2023-01-18/4683291058624_7b1534b4aa5b8cee3cc3_192.png"
     },
@@ -10913,7 +10972,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/pisa/27f76cc4a59d42a0.png"
         }
       ],
-      "rank": 102,
+      "rank": 103,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2024-10-01/7811161557506_9a85e292faef3d968077_192.png"
     },
@@ -10927,7 +10986,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/real_sporting_de_gijonsvg/32aa60422a9a2d16.png"
         }
       ],
-      "rank": 103,
+      "rank": 104,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2026-09-17/12085665426678_b4a5947fae45c43a5c3d_192.jpg"
     },
@@ -10941,7 +11000,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/rfkjr/b6cc2591ae8f18f4.png"
         }
       ],
-      "rank": 104,
+      "rank": 105,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2026-06-30/11467176920455_b704b75a3e92740a5078_192.jpg"
     },
@@ -10955,7 +11014,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/rileyface/a54c6142162a21f4.jpg"
         }
       ],
-      "rank": 105,
+      "rank": 106,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2023-08-21/5759789565255_5eaceda8b6d3b3f3f375_192.png"
     },
@@ -10969,7 +11028,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/ronaldo/f9230c528e4312a3.png"
         }
       ],
-      "rank": 106,
+      "rank": 107,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2024-03-01/6729462708611_ee2b6603946b7e025d9c_192.jpg"
     },
@@ -10983,7 +11042,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/sep/5b9baed5c650e178.png"
         }
       ],
-      "rank": 107,
+      "rank": 108,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2024-05-17/7134816467444_e5d232134eb1c74e2924_192.png"
     },
@@ -10997,7 +11056,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/shaqiri/74bcc9cf6aef66c0.jpg"
         }
       ],
-      "rank": 108,
+      "rank": 109,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2021-04-25/1992269518182_7117865b06a8e7be6fa0_192.jpg"
     },
@@ -11011,7 +11070,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/slovenia/625a9c66892987e4.png"
         }
       ],
-      "rank": 109,
+      "rank": 110,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2023-07-12/5563431312629_1d2d4fa8c076696001b9_192.jpg"
     },
@@ -11025,7 +11084,7 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/tr/63e18fbcf888ce0b.png"
         }
       ],
-      "rank": 110,
+      "rank": 111,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2020-03-27/1032063696336_978da886c2347344d139_192.jpg"
     },
@@ -11039,10 +11098,10 @@
           "url": "https://emoji.slack-edge.com/TG47D1M7Y/transferroom/112932c1a0bed82d.png"
         }
       ],
-      "rank": 111,
+      "rank": 112,
       "count": 1,
       "avatar": "https://avatars.slack-edge.com/2022-08-02/3880095612405_a0dd257c4410f3018659_192.png"
     }
   ],
-  "fetched_at": "2026-12-04T17:47:05.562894+00:00"
+  "fetched_at": "2026-12-12T02:15:22.374965+00:00"
 }
